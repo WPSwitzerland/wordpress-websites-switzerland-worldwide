@@ -37,6 +37,7 @@ Please submit changes and additions to this repository via Patch or Pull Request
 - [Christoph Ackermann](https://www.rocketsky.ch/ueber-rocketsky/) - [@acki](https://github.com/acki/)
 - [Claudio Rimann](https://claudiorimann.ch/) - [@pandulu](https://x.com/pandulu)
 - [Claudio Schwarz](https://www.claudioschwarz.com/) - [@purzlbaum](https://x.com/purzlbaum)
+- [Dax Castellon](https://daxcastellon.dev/)
 - [Kevin Walker](https://kevinwalker.ch/)
 - [Marc Wieland](https://marcwieland.name/)
 - [Mark Howells-Mead](https://permanenttourist.ch/topic/wordpress/) - [Bluesky](https://bsky.app/profile/permanenttourist.ch)
